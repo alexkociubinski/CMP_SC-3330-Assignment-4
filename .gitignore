@@ -1,0 +1,10 @@
+# Maven build output
+enchanted-courier-guild/target/
+
+# macOS system files
+.DS_Store
+**/.DS_Store
+
+# IntelliJ files
+.idea/
+*.iml
