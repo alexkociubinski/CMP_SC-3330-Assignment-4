@@ -1,0 +1,10 @@
+/Users/alexkociubinski/Desktop/CMP_SC 3330/A4/CMP_SC-3330-Assignment-4/enchanted-courier-guild/src/test/java/edu/oop/guild/creature/CreatureTest.java
+/Users/alexkociubinski/Desktop/CMP_SC 3330/A4/CMP_SC-3330-Assignment-4/enchanted-courier-guild/src/test/java/edu/oop/guild/factory/RealmFactoryTest.java
+/Users/alexkociubinski/Desktop/CMP_SC 3330/A4/CMP_SC-3330-Assignment-4/enchanted-courier-guild/src/test/java/edu/oop/guild/log/GuildLogTest.java
+/Users/alexkociubinski/Desktop/CMP_SC 3330/A4/CMP_SC-3330-Assignment-4/enchanted-courier-guild/src/test/java/edu/oop/guild/model/DeliveryPlanTest.java
+/Users/alexkociubinski/Desktop/CMP_SC 3330/A4/CMP_SC-3330-Assignment-4/enchanted-courier-guild/src/test/java/edu/oop/guild/model/DeliveryRequestTest.java
+/Users/alexkociubinski/Desktop/CMP_SC 3330/A4/CMP_SC-3330-Assignment-4/enchanted-courier-guild/src/test/java/edu/oop/guild/model/EnumLabelTest.java
+/Users/alexkociubinski/Desktop/CMP_SC 3330/A4/CMP_SC-3330-Assignment-4/enchanted-courier-guild/src/test/java/edu/oop/guild/notification/NotificationAdapterTest.java
+/Users/alexkociubinski/Desktop/CMP_SC 3330/A4/CMP_SC-3330-Assignment-4/enchanted-courier-guild/src/test/java/edu/oop/guild/seal/PackageSealTest.java
+/Users/alexkociubinski/Desktop/CMP_SC 3330/A4/CMP_SC-3330-Assignment-4/enchanted-courier-guild/src/test/java/edu/oop/guild/service/DeliveryPlannerTest.java
+/Users/alexkociubinski/Desktop/CMP_SC 3330/A4/CMP_SC-3330-Assignment-4/enchanted-courier-guild/src/test/java/edu/oop/guild/strategy/DeliveryCostStrategyTest.java
