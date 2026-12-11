@@ -6,7 +6,7 @@ public class GlowStoneSeal implements PackageSeal{
     //apply the diamond symbols
     @Override
     public String apply(String label){
-        Objects.requreNonNull(label, "label");
+        Objects.requireNonNull(label, "label");
         return "◆ " + label + " ◆";
     }
 
